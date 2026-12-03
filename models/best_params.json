@@ -1,0 +1,34 @@
+{
+  "model": "Random Forest",
+  "params": {
+    "n_estimators": 100,
+    "max_depth": 8,
+    "min_samples_leaf": 10,
+    "max_features": 0.5
+  },
+  "cv_rmse": 140.10023036884903,
+  "features": [
+    "year",
+    "month",
+    "quarter",
+    "week_of_year",
+    "trend_index",
+    "is_year_end",
+    "retail_peak_season_proxy",
+    "avg_price_lag_1",
+    "product_avg_price_hist",
+    "product_active_weeks_hist",
+    "transaction_count_lag_1",
+    "unique_customers_lag_1",
+    "price_change_vs_hist",
+    "sales_lag_1",
+    "sales_lag_2",
+    "sales_lag_4",
+    "sales_roll_mean_4",
+    "sales_roll_mean_8",
+    "sales_roll_std_4",
+    "transaction_roll_mean_4",
+    "customer_roll_mean_4",
+    "market_activity_proxy_lag1"
+  ]
+}
