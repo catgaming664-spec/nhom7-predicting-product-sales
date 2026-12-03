@@ -1,0 +1,3 @@
+Selected on validation RMSE: Hist Gradient Boosting
+Validation RMSE: 163.70248100
+Model path: C:\Users\namkh\Downloads\nhom7-predicting-product-sales-main - Copy\models\best_model.pkl

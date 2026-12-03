@@ -1,0 +1,9 @@
+﻿,dtype,missing,missing_pct,unique
+invoice,str,0,0.0,53628
+stockcode,str,0,0.0,5305
+description,str,4382,0.41,5698
+quantity,int64,0,0.0,1057
+invoicedate,str,0,0.0,47635
+price,float64,0,0.0,2807
+customer_id,float64,243007,22.77,5942
+country,str,0,0.0,43

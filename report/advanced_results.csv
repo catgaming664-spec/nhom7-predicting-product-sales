@@ -1,0 +1,3 @@
+﻿model,CV_RMSE,Validation_MSE,Validation_MAE,Validation_RMSE,Validation_R2,best_params
+Hist Gradient Boosting,148.42352070156505,26798.50228466997,37.93719153800365,163.70248099729574,0.5290059949712368,"{'max_iter': 100, 'learning_rate': 0.05, 'max_leaf_nodes': 15}"
+Random Forest,152.502090998004,32297.730393862905,41.13263932631254,179.71569323201274,0.4323549417070699,"{'n_estimators': 60, 'max_depth': 10, 'min_samples_leaf': 2}"
